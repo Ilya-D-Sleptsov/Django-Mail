@@ -1,10 +1,14 @@
 ## Небольшая инструкция для быстрого понимания сего творения:
 ### Я сам всё протестил, и вроде всё работает.
 
+</br>
+
 #### На всякий напишу)
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py runserver
+##### pip install -r requirements.txt
+##### python manage.py migrate
+##### python manage.py runserver
+
+</br>
 
 | Задание | Метод | URL | Что вводить |
 |---------|-------|-----|-------------|
