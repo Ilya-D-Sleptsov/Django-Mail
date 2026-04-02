@@ -1,6 +1,11 @@
 ## Небольшая инструкция для быстрого понимания сего творения:
 ### Я сам всё протестил, и вроде всё работает.
 
+#### На всякий напишу)
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+
 | Задание | Метод | URL | Что вводить |
 |---------|-------|-----|-------------|
 | **Отправка письма** | `POST` | `/api/messages/send/` | JSON: `{"sender": "sudent@urfu.ru", "receiver": "teacher@urfu.ru", "title": "тема", "content": "текст"}` |
